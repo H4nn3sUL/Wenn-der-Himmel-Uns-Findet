@@ -4,7 +4,7 @@ Eine deutschsprachige Ren'Py-Romance-Visual-Novel in Shiomi, einer kleinen Küst
 
 ## Umfang
 
-Die gemeinsame Handlung, drei Routen mit jeweils eigenen Konflikten und Entscheidungen sowie mehrere Enden ergeben je nach Lesetempo etwa 25–35 Minuten pro Route. Das wahre Ende wird nach Abschluss aller drei Romanzen freigeschaltet.
+Die gemeinsame Handlung, drei Routen mit jeweils eigenen Konflikten und Entscheidungen sowie mehrere Enden ergeben je nach Lesetempo etwa 15–25 Minuten pro Route. Das wahre Ende wird nach Abschluss aller drei Romanzen freigeschaltet.
 
 ## Starten
 

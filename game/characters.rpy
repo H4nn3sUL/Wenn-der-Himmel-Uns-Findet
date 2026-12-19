@@ -4,6 +4,7 @@ define e = Character("Miki", color="#ffe39a")
 define r = Character("Sumi", color="#c5c6ff")
 define s = Character("Sora", color="#b9ecdf")
 define m = Character("Miyake", color="#dddddd")
+define p = Character("Hanas Vater", color="#e5c7a8")
 
 default affection_hana = 0
 default affection_miki = 0

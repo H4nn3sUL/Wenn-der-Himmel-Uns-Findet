@@ -237,7 +237,7 @@ label route_hana:
     scene bg cafe with dissolve
     play music "audio/bgm/PerituneMaterial_Gentle Theme_Guitar.ogg" fadein 1.0
     "Am folgenden Samstag half ich im Café. Hanas Vater stellte eine Kiste neben den Tresen: eine alte Umzugsanzeige, schon zweimal gefaltet."
-    m "Hana hat dir bestimmt erzählt, dass ich über einen Neustart nachdenke. Ich möchte nicht, dass sie aus Rücksicht auf mich hierbleibt."
+    p "Hana hat dir bestimmt erzählt, dass ich über einen Neustart nachdenke. Ich möchte nicht, dass sie aus Rücksicht auf mich hierbleibt."
     show hana sad at heroine_hana
     a "Ich möchte auch nicht, dass du wegen mir auf etwas verzichtest. Aber ich will, dass du mich fragst, bevor du für mich entscheidest."
     "Ihr Vater legte die Anzeige beiseite. Das Gespräch löste nicht alle Sorgen, aber zum ersten Mal sprachen beide über dieselbe Zukunft."
@@ -257,6 +257,27 @@ label route_hana:
         "Hana fragen, ob sie dir beim nächsten Mal auch von sich aus etwas erzählt.":
             a "Ja. Ich möchte nicht immer warten, bis du die richtige Frage stellst."
     "Über dem Hafen riss ein schmaler Streifen Wolken auf. Hana zeigte mir die Stelle, an der der Himmel wieder klar werden würde."
+    scene bg classroom with dissolve
+    play music "audio/bgm/PerituneMaterial_Breeze_loop.ogg" fadein 1.0
+    "In der folgenden Woche sollte Hana vor der Schülerversammlung für die Sternwarte werben. Sie hatte drei Seiten vorbereitet und strich am Rand jedes Wort an, das nach Bitte klang."
+    show hana sad at heroine_hana
+    a "Wenn ich nervös werde, rede ich zu schnell. Und wenn sie Nein sagen, klingt alles, was ich vorhatte, plötzlich albern."
+    n "Du musst nicht so klingen, als hättest du keine Angst. Sag ihnen, was dir wichtig ist."
+    a "Das ist schwerer als ein auswendig gelernter Text."
+    "Am nächsten Morgen wartete ich vor dem Versammlungsraum. Hana ging hinein, die Rede zusammengefaltet in ihrer Hand. Ich blieb draußen, bis die Tür wieder aufging."
+    a "Ich habe nicht alles gesagt. Aber ich habe ihnen erzählt, wie es ist, auf dem Dach neben jemandem still sein zu dürfen."
+    n "Und was haben sie gesagt?"
+    a "Sie haben gefragt, wann die nächste Beobachtung ist."
+    "Für die erste öffentliche Probe meldeten sich vier neue Helfer. Hana lächelte nicht triumphierend. Sie sah nur aus, als könnte sie endlich einmal ausatmen."
+    scene bg observatory with dissolve
+    "Als wir die Kuppel für den Sommerabend vorbereiteten, klemmte das Teleskop erneut. Hana hielt inne, statt sofort die Schuld bei sich zu suchen."
+    show hana neutral at heroine_hana
+    a "Wir brauchen einen Reparaturplan. Und wenn es nicht klappt, brauchen wir einen Plan für die Karten."
+    n "Wir haben beides. Zusammen."
+    "Sie rief Sora dazu. Gemeinsam fanden wir den lockeren Verschluss, den keiner von uns allein bemerkt hatte."
+    a "Früher dachte ich, ich müsste zuerst mutig sein, bevor ich um Hilfe bitten darf."
+    n "Vielleicht fängt Mut damit an, dass du es trotzdem tust."
+    "Hana lehnte ihre Stirn an meine Schulter. Das Teleskop war wieder frei beweglich. Auf der Liste für den Sommerabend standen inzwischen mehr Namen, als wir Stühle hatten."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
@@ -361,6 +382,25 @@ label route_miki:
     "Als der Bus einfuhr, schickte Miki keine perfekte Nachricht. Nur eine echte. Danach schob sie das Handy in die Tasche und atmete durch."
     e "Ich glaube, ich habe gerade aufgehört, auf ein altes Gespräch zu warten. Das nächste kann trotzdem noch kommen."
     "Sie sah mich an und lächelte, ohne den Blick gleich wieder abzuwenden."
+    scene bg observatory with dissolve
+    play music "audio/bgm/PerituneMaterial_Soft_Day_loop.ogg" fadein 1.0
+    "Miki wollte die Geschichten aus der Regenprobe auf kleine Karten schreiben und bei der Beobachtungsnacht auslegen. Als wir die ersten Zettel sortierten, zog sie einen heraus und steckte ihn sofort wieder ein."
+    show miki shy at heroine_miki
+    e "Der ist von mir. Ich habe geschrieben, dass ich manchmal Witze mache, damit niemand merkt, wenn ich nicht weiß, wie ich um Gesellschaft bitten soll."
+    n "Du musst ihn nicht auslegen."
+    e "Ich weiß. Aber wenn er nur in meiner Tasche bleibt, kann ich so tun, als wäre ich die Einzige, die so denkt."
+    "Sie entschied sich, den Zettel anonym an die Wand zu hängen. Eine Stunde später stand darunter eine Antwort: {i}Ich dachte, nur mir geht es so.{/i}"
+    e "Vielleicht muss ich gar nicht für alle fröhlich sein. Vielleicht kann ich einfach sagen, wenn ich bleiben möchte."
+    "Sie nahm meine Hand. Nicht als Pointe und nicht, um eine Reaktion zu bekommen. Nur weil sie es wollte."
+    scene bg coast with dissolve
+    play sound "audio/sfx/ambience/wind_and_trees1.mp3"
+    "Einige Tage später kam eine Nachricht von ihrer früheren Freundin: ein Foto von zwei Tassen im neuen Zuhause. Miki sah lange darauf."
+    e "Ich freue mich, dass es ihr gut geht. Und ich bin traurig, dass wir nicht mehr denselben Alltag teilen. Ich dachte, wenn ich das sage, macht es alles schlimmer."
+    n "Es macht nur wahr, was ohnehin schon da ist."
+    e "Ich will ihr antworten, aber nicht so, als könnte ein Text die alte Freundschaft einfach wieder einsetzen."
+    "Sie schrieb, dass sie sich über das Foto freue, dass sie die Freundin vermisse und dass sie nicht sofort wieder so tun wolle, als sei nichts passiert. Dann legte sie das Handy weg."
+    e "Ich kann sie liebhaben und trotzdem neue Menschen in mein Leben lassen. Das ist komisch. Und irgendwie erleichternd."
+    "Der Wind roch nach Salz. Miki erzählte mir von einer Zeichnung, die sie für die Einladungen machte, und fragte, ob ich die erste unterschreiben würde."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
@@ -459,6 +499,28 @@ label route_sumi:
         "Sumi fragen, was sie gern täte, wenn niemand etwas von ihr erwartet.":
             r "Heute? Hier sitzen. Und danach mit dir nach Hause gehen. Das ist Antwort genug."
     "Sie legte das Notizbuch zwischen uns. Zum ersten Mal war auf der Seite kein einziger Stichpunkt."
+    scene bg classroom with dissolve
+    play music "audio/bgm/PerituneMaterial_Memories6_loop.ogg" fadein 1.0
+    "Am Montag bekam Sumi den Entwurf des Antrags zurück. Die Direktorin hatte am Rand notiert: {i}Der Nutzen für die Schule bleibt unklar.{/i}"
+    show sumi sad at heroine_sumi
+    r "Ich habe fünf Seiten über Sicherheit und Verantwortung geschrieben. Kein einziges Wort darüber, was die Sternwarte den Schülern bedeutet."
+    n "Vielleicht hast du versucht, eine Ablehnung unmöglich zu machen, statt ihnen zu zeigen, was sie verlieren würden."
+    r "Das ist eine unangenehm treffende Unterscheidung."
+    "Wir gingen die Aussagen der Besucher durch. Ein Erstklässler schrieb, dass er auf dem Dach zum ersten Mal eine Frage stellen durfte, ohne ausgelacht zu werden. Eine Lehrerin erinnerte sich an ihre erste klare Nacht in Shiomi."
+    r "Das ist kein messbarer Nutzen."
+    n "Es ist trotzdem ein Grund."
+    "Sumi legte die Tabellen beiseite. Sie begann den Antrag neu, diesmal mit einer Seite, auf der keine einzige Zahl stand."
+    r "Ich möchte nicht, dass sie den Raum behalten, weil ich jede mögliche Kritik vorher beantwortet habe. Ich möchte, dass sie verstehen, warum er offen bleiben sollte."
+    "Sie las den neuen Absatz laut vor. Ihre Stimme zitterte beim ersten Satz und wurde beim zweiten ruhiger."
+    scene bg hallway with dissolve
+    play sound "audio/sfx/daily/knocking_a_wooden_door2.mp3"
+    "Auf dem Flur wartete ihr Vater nach der Arbeit. Er hatte die überarbeitete Fassung gelesen und wollte wissen, ob Sumi wirklich hinter jedem Satz stand."
+    show sumi neutral at heroine_sumi
+    r "Ja. Ich will den Antrag einreichen. Und ich weiß noch nicht, was ich danach studiere. Ich möchte, dass du mich fragst, statt die Antwort für mich vorzubereiten."
+    "Ihr Vater schwieg einen Moment. Dann sagte er, dass er sie unterstützen würde, auch wenn sie später einen anderen Weg wählte. Er hatte nicht alles verstanden. Aber er hörte zu."
+    r "Ich hatte Angst, dass eine eigene Entscheidung bedeutet, jemanden zurückzulassen. Vielleicht bedeutet sie nur, die Tür nicht von außen schließen zu lassen."
+    n "Du hast sie offen gelassen."
+    "Sie schob den Antrag in die Mappe. Diesmal lag obenauf keine Checkliste, sondern die Seite mit den Stimmen der Besucher."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
