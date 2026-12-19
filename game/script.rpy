@@ -72,12 +72,102 @@ label start:
             $ chosen_route = "sumi"
             $ affection_sumi += 1
 
+    call chapter_first_light
+    call chapter_rainy_night
+    call chapter_open_roof
+
     if chosen_route == "hana":
         jump route_hana
     elif chosen_route == "miki":
         jump route_miki
     else:
         jump route_sumi
+
+label chapter_first_light:
+    scene bg classroom with dissolve
+    play music "audio/bgm/PerituneMaterial_Soft_Day_loop.ogg" fadein 1.0
+    "Am Montag nach der ersten Besichtigung klebte Sora einen Kalender an die Tür des Clubraums. Noch sechs Wochen bis zur Entscheidung der Direktorin."
+    s "Wir brauchen mehr als Unterschriften. Wenn wir zeigen, dass die Sternwarte regelmäßig genutzt wird, kann sie nicht als leerer Raum aus dem Plan gestrichen werden."
+    show miki neutral at heroine_miki
+    e "Also machen wir jede Woche etwas, zu dem Leute wirklich kommen wollen. Snacks helfen. Ich habe das wissenschaftlich geprüft."
+    show sumi neutral at heroine_sumi_left
+    r "Mit einer Stichprobe von dir selbst?"
+    e "Eine sehr zuverlässige Stichprobe."
+    show hana neutral at heroine_hana
+    a "Und wir sollten herausfinden, warum der Club damals aufgehört hat. Vielleicht ist da etwas, das wir besser machen können."
+    "Sora legte ein altes, ledergebundenes Buch auf den Tisch. Staub lag in den Falzen. Auf dem Deckel stand in der Handschrift meiner Mutter: {i}Beobachtungsbuch, Frühling.{/i}"
+    n "Das hat ihr gehört."
+    s "Ich wusste nicht, dass ihr verwandt seid. Es lag ganz hinten im Schrank. Ich dachte, du solltest es zuerst sehen."
+    "Zwischen zwei Tabellen steckte eine Notiz: {i}Wenn das Dach wieder voll ist, lasst die Tür offen. Nicht jeder kommt wegen der Sterne.{/i}"
+    menu:
+        "Das Buch gemeinsam mit den anderen lesen.":
+            "Ich wollte die Handschrift für mich behalten. Aber wenn wir es teilen, gehört die Erinnerung vielleicht nicht nur mir."
+            a "Wir lesen es zusammen. Eine Seite nach der anderen."
+        "Die Notiz als Motto für die öffentliche Nacht verwenden.":
+            $ affection_hana += 1
+            "Miki schrieb die Worte auf eine Karte und stellte sie in die Mitte des Tisches."
+            e "Das klingt, als würde der alte Club uns die Tür aufhalten."
+    "Am Ende des Treffens hatte jede Person eine Aufgabe. Sumi übernahm den Antrag, Hana die Sternkarten, Miki die Einladungen. Sora versprach, die Kuppel wieder gängig zu machen."
+    "Ich steckte das Beobachtungsbuch in meine Tasche. Zum ersten Mal seit drei Jahren trug ich etwas von meiner Mutter zurück zu den Menschen, mit denen sie es geteilt hatte."
+    return
+
+label chapter_rainy_night:
+    scene bg city with dissolve
+    play music "audio/bgm/PerituneMaterial_Memories6_Piano_loop.ogg" fadein 1.0
+    play sound "audio/sfx/ambience/raining.mp3"
+    "Die erste Probe fiel in den Regen. Wasser rann an den Fenstern des Clubraums hinab, während draußen die Wolken jede Sicht auf den Himmel verschluckten."
+    show sora neutral at heroine_sora_right
+    s "Die Besucherzahlen für eine Nachtbeobachtung bei Regen werden überschaubar sein."
+    show miki happy at heroine_miki_center
+    e "Dann wird es eben eine Nacht der Geschichten. Ich kann Kekse backen, die wie Wolken aussehen."
+    show sumi neutral at heroine_sumi_left
+    r "Der Antrag braucht einen Plan für schlechtes Wetter. Sonst kann ich ihn gleich neu schreiben."
+    hide sora
+    hide miki
+    hide sumi
+    "Zwischen Sternkarten, Papiermodellen und dem gleichmäßigen Ticken des Regens musste der Club zum ersten Mal beweisen, dass er auch ohne klaren Himmel etwas zu geben hatte."
+    menu:
+        "Die Sternkarten in eine kleine Ausstellung verwandeln.":
+            $ affection_hana += 1
+            show hana happy at heroine_hana
+            a "Wir können zeigen, wie sich der Himmel über Shiomi verändert hat. Nicht nur, was gerade über uns steht."
+            "Hana spannte eine Leine quer durch den Raum. Die alten Karten wurden zu einer Zeitreise über dreißig Jahre."
+        "Eine Geschichte zu jedem Sternbild sammeln.":
+            $ affection_miki += 1
+            show miki shy at heroine_miki
+            e "Nicht die perfekte Geschichte. Die, die jemand als Kind erfunden hat, weil er sich im Dunkeln nicht allein fühlen wollte."
+            "Miki bat jede Person, eine eigene Geschichte aufzuschreiben. Auf den Zetteln standen Drachen, verlorene Katzen und ein sehr müder Hase."
+        "Aus der Ausstellung einen nachvollziehbaren Sicherheitsplan machen.":
+            $ affection_sumi += 1
+            show sumi happy at heroine_sumi
+            r "Du hast gerade freiwillig einen Ablaufplan vorgeschlagen. Ich notiere das als historischen Moment."
+            "Sumi teilte den Raum in Stationen ein und ließ Besucher selbst entscheiden, wo sie beginnen wollten."
+    "Als wir fertig waren, sah der Clubraum nicht mehr nach einem Ort aus, der auf bessere Tage wartete."
+    s "Meine Schwester war früher hier. Sie kam nie wegen der Planeten. Sie sagte, auf dem Dach durfte sie Fragen stellen, auf die niemand sofort eine Antwort hatte."
+    n "Warum bist du gegangen?"
+    s "Weil ich dachte, wenn ich nicht die Letzte bin, die den Schlüssel hat, muss ich den Abschied nicht erleben. War eine schlechte Theorie."
+    "Sora lächelte kurz. Auch sie wollte diesen Ort nicht retten, um alles beim Alten zu lassen."
+    return
+
+label chapter_open_roof:
+    scene bg rooftop with dissolve
+    play sound "audio/sfx/daily/large_glass_window_O.mp3"
+    "Am Freitag riss der Himmel auf. Wir durften die Kuppel für eine Stunde öffnen, bevor der Hausmeister abschloss."
+    show hana neutral at heroine_hana
+    "Hana richtete das Teleskop aus, Miki zählte die Besucher auf den Stufen, und Sumi prüfte die Liste ein letztes Mal."
+    a "Eine Stunde ist nicht viel."
+    n "Es ist länger als gar nicht."
+    "Eine Familie mit einem kleinen Kind kam als Erste. Dann zwei Schüler, die behaupteten, nur zufällig vorbeizugehen. Bald standen alle dicht an der Kuppel."
+    show miki happy at heroine_miki_center
+    e "Der kleine Wagen da ist Jupiter. Ich habe ihn selbst entdeckt. Also, auf der Karte. Vor fünf Minuten."
+    show sumi shy at heroine_sumi_left
+    r "Ich hätte nie gedacht, dass ich einmal erklären würde, warum man nicht durchs Okular schubst."
+    "Das Kind lachte und sah trotzdem noch einmal hin. Als die Besucher gingen, blieben ihre Fragen auf einem Zettel zurück."
+    n "Wir haben ihnen keine perfekte Nacht versprochen. Trotzdem sind sie gekommen."
+    s "Dann sollten wir ihnen einen Grund geben, wiederzukommen. Das Sommerfest ist noch weit genug entfernt, dass wir etwas aufbauen können."
+    "Auf der Treppe meinte ich für einen Augenblick, die Stimme meiner Mutter zwischen dem Wind zu hören. Es war nur das Metall der Kuppel, das sich abkühlte."
+    "Aber das alte Buch in meiner Tasche war echt. Und die Menschen, die mit mir auf dem Dach gewesen waren, auch."
+    return
 
 label route_hana:
     scene bg coast with dissolve
@@ -144,6 +234,29 @@ label route_hana:
     n "Dann haben wir den Himmel wenigstens für uns gerettet."
     "Hana sah auf die handgeschriebenen Einladungen. Zum ersten Mal wirkte sie nicht, als müsste sie allein für alle hoffen."
     a "Ich glaube, genau deshalb möchte ich diesen Ort behalten. Weil hier niemand so tun muss, als wäre er allein."
+    scene bg cafe with dissolve
+    play music "audio/bgm/PerituneMaterial_Gentle Theme_Guitar.ogg" fadein 1.0
+    "Am folgenden Samstag half ich im Café. Hanas Vater stellte eine Kiste neben den Tresen: eine alte Umzugsanzeige, schon zweimal gefaltet."
+    m "Hana hat dir bestimmt erzählt, dass ich über einen Neustart nachdenke. Ich möchte nicht, dass sie aus Rücksicht auf mich hierbleibt."
+    show hana sad at heroine_hana
+    a "Ich möchte auch nicht, dass du wegen mir auf etwas verzichtest. Aber ich will, dass du mich fragst, bevor du für mich entscheidest."
+    "Ihr Vater legte die Anzeige beiseite. Das Gespräch löste nicht alle Sorgen, aber zum ersten Mal sprachen beide über dieselbe Zukunft."
+    a "Ich will den Sommer hier erleben. Danach reden wir weiter."
+    "Sie bat ihren Vater, das Café bis zum Ende des Sommers in Shiomi zu lassen. Er versprach, es zu versuchen."
+    scene bg coast with dissolve
+    play sound "audio/sfx/ambience/wind_at_night1.mp3"
+    show hana shy at heroine_hana
+    "Später gingen wir am Wasser entlang. Hana erzählte von dem Abend, an dem ihre kleine Schwester im Sturm nicht schlafen konnte."
+    a "Ich hatte selbst Angst. Aber ich erfand Sterne hinter den Wolken, bis sie eingeschlafen war."
+    n "Du musstest nicht so tun, als hättest du keine Angst."
+    a "Ich weiß. Bei dir kann ich es vielleicht lernen."
+    menu:
+        "Hana sagen, dass du neben ihr bleibst, auch wenn der Plan sich ändert.":
+            $ affection_hana += 1
+            a "Das ist besser als ein Versprechen, das der Himmel für uns entscheiden müsste."
+        "Hana fragen, ob sie dir beim nächsten Mal auch von sich aus etwas erzählt.":
+            a "Ja. Ich möchte nicht immer warten, bis du die richtige Frage stellst."
+    "Über dem Hafen riss ein schmaler Streifen Wolken auf. Hana zeigte mir die Stelle, an der der Himmel wieder klar werden würde."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
@@ -225,6 +338,29 @@ label route_miki:
     n "Bei mir darfst du auch einfach Miki sein."
     e "Dann darfst du bei mir auch einfach Naoto sein."
     "Sie legte ihren Kopf an meine Schulter. Das war die stillste und zugleich mutigste Geste des ganzen Abends."
+    scene bg classroom with dissolve
+    play music "audio/bgm/PerituneMaterial_Memories_loop.ogg" fadein 1.0
+    "Am Dienstag fand Miki einen Brief in ihrem Spind. Die Handschrift gehörte ihrer früheren besten Freundin. Sie las ihn nicht sofort."
+    show miki sad at heroine_miki
+    e "Sie schreibt, dass sie mich vermisst. Ein Teil von mir ist glücklich. Der andere ist wütend, dass ich so lange auf diese Worte warten musste."
+    n "Beides kann gleichzeitig stimmen."
+    e "Ich weiß nur nicht, ob ich ihr antworten soll. Wenn ich nett bin, klingt es, als wäre nichts gewesen. Wenn ich ehrlich bin, könnte ich sie verlieren."
+    "Miki faltete den Brief und steckte ihn nicht weg. Sie bat mich, mit ihr zum Bahnhof zu gehen, während sie nach einer Antwort suchte."
+    scene bg city with dissolve
+    show miki casual at heroine_miki
+    "Wir saßen auf einer Bank am Busbahnhof. Die Anzeigetafel sprang von einer Minute auf die nächste."
+    e "Ich könnte schreiben: Ich vermisse dich auch. Aber ich möchte nicht wieder so tun, als wäre alles leicht."
+    menu:
+        "Ihr raten, genau das zu schreiben.":
+            $ affection_miki += 1
+            n "Du musst sie nicht bestrafen. Du musst dich aber auch nicht kleiner machen, damit sie bleibt."
+            e "Dann schreibe ich die ganze Wahrheit. Mit einem Satz, der nicht weglächelt."
+        "Miki den Raum lassen, selbst zu entscheiden.":
+            n "Ich sitze hier. Du musst keine Antwort fertig haben, bevor der Bus kommt."
+            e "Das hilft. Vielleicht ist Warten nicht dasselbe wie Weglaufen."
+    "Als der Bus einfuhr, schickte Miki keine perfekte Nachricht. Nur eine echte. Danach schob sie das Handy in die Tasche und atmete durch."
+    e "Ich glaube, ich habe gerade aufgehört, auf ein altes Gespräch zu warten. Das nächste kann trotzdem noch kommen."
+    "Sie sah mich an und lächelte, ohne den Blick gleich wieder abzuwenden."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
@@ -301,6 +437,28 @@ label route_sumi:
     r "Ich glaube, ich habe jemanden gefunden, dessen Nähe ich nicht mehr hinter einem Antrag verstecken möchte."
     n "Gut. Denn ich wollte dich auch ohne Akten wiedersehen."
     "Sie lächelte so offen, dass ich beinahe vergaß zu atmen."
+    scene bg cafe with dissolve
+    play music "audio/bgm/PerituneMaterial_Gentle Theme_MusicBox.ogg" fadein 1.0
+    "Am Samstag bat Sumi mich, sie zu einem Empfang ihres Vaters zu begleiten. Nicht als Unterstützung für seine Kanzlei, sagte sie, sondern weil sie dort ein Gespräch führen wollte."
+    show sumi neutral at heroine_sumi
+    r "Wenn ich wieder klein beigebe, merke ich es wahrscheinlich erst hinterher. Bleibst du in der Nähe? Du musst nichts für mich sagen."
+    n "Ich bleibe."
+    "Sie begrüßte ihren Vater höflich, aber diesmal ohne sich hinter fertigen Antworten zu verstecken. Sie erklärte, dass sie die Sternwarte öffnen und ihre eigenen Pläne erst danach entscheiden würde."
+    r "Ich weiß noch nicht, was ich werden möchte. Aber ich weiß, was ich diesen Sommer nicht verpassen will."
+    "Ihr Vater fragte nach dem Antrag. Sumi zeigte ihm die unterschriebenen Seiten und erzählte von den Besuchern auf dem Dach."
+    "Als wir hinausgingen, wirkte sie nicht siegreich. Nur erleichtert, dass sie ihre eigene Stimme benutzt hatte."
+    scene bg rooftop with dissolve
+    show sumi shy at heroine_sumi
+    "Später saßen wir auf den Stufen der Kuppel. Sumi hatte ihre Notizen mitgebracht, ließ das Heft aber geschlossen."
+    r "Ich dachte, Nähe bedeutet, dass man vorher einen Plan hat. Bei dir fühle ich mich sicher, obwohl ich nicht weiß, was als Nächstes kommt."
+    n "Dann müssen wir es nicht heute festlegen."
+    menu:
+        "Sumi sagen, dass du sie auch ohne fertigen Plan wiedersehen willst.":
+            $ affection_sumi += 1
+            r "Das ist eine überraschend gute Formulierung. Ich werde sie nicht in die Akte schreiben."
+        "Sumi fragen, was sie gern täte, wenn niemand etwas von ihr erwartet.":
+            r "Heute? Hier sitzen. Und danach mit dir nach Hause gehen. Das ist Antwort genug."
+    "Sie legte das Notizbuch zwischen uns. Zum ersten Mal war auf der Seite kein einziger Stichpunkt."
     scene bg festival with dissolve
     play music "audio/bgm/PerituneMaterial_Sakuya4.ogg" fadein 1.5
     play sound "audio/sfx/ambience/fireworks_festival1.mp3"
