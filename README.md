@@ -1,12 +1,16 @@
 # Wenn der Himmel uns findet
 
-Eine deutschsprachige Ren'Py-Romance-Visual-Novel in Shiomi, einer kleinen Küstenstadt in Kanagawa. Folge Naoto und dem Astronomieclub durch drei Romanzen, mehrere Entscheidungen, drei Routenenden, ein Freundschaftsende und ein freischaltbares wahres Ende.
+Eine deutschsprachige Ren'Py-Romance-Visual-Novel in Shiomi, einer kleinen Küstenstadt in Kanagawa. Naoto und der Astronomieclub haben sechs Wochen, um die alte Sternwarte vor der Schließung zu bewahren. Lies das Beobachtungsbuch seiner Mutter, bringe die Gemeinschaft auf das Dach zurück und erlebe eine von drei eigenständigen Romanzen mit Hana, Miki oder Sumi.
+
+## Umfang
+
+Die gemeinsame Handlung, drei Routen mit jeweils eigenen Konflikten und Entscheidungen sowie mehrere Enden ergeben je nach Lesetempo etwa 15–25 Minuten pro Route. Das wahre Ende wird nach Abschluss aller drei Romanzen freigeschaltet.
 
 ## Starten
 
 ### Windows-Version
 
-1. `WennDerHimmelUnsFindet-1.0.0-win.zip` vollständig entpacken.
+1. Das Windows-Release-ZIP vollständig entpacken.
 2. Im entpackten Ordner `WennDerHimmelUnsFindet.exe` doppelklicken.
 
 Das Spiel läuft ohne Ren'Py-Launcher. Die EXE muss im entpackten Spielordner bleiben, weil sie die mitgelieferte Engine und Spieldateien benötigt.
